@@ -178,7 +178,7 @@
 <header>
   <div class="icon">⚙︎</div>
   <h1>Hardware</h1>
-  <div class="subtitle">RTL · CPU Architecture · Power Electronics · Optical Technology · Interactive Presentations</div>
+  <div class="subtitle">SoC Design · RTL · Arithmetic &amp; ML Hardware · CPU Architecture · Power Electronics · Interactive Presentations</div>
   <p>A collection of synthesisable RTL designs, SoC subsystems, arithmetic hardware, and interactive educational presentations covering modern hardware engineering topics. Browse the interactive decks below, or follow the repo links for the underlying source code.</p>
 </header>
 <!-- series-index:start (brief 45) -->
@@ -186,7 +186,9 @@
   <h2 id="series-h">Series in this index</h2>
   <p class="series-note">15 of the library's 64 series (a series is one hub page that lists its decks).</p>
   <ul>
+    <li><a href="https://brendanjameslynskey.github.io/SoC/">Modern SoC Design</a><span>Packaging, chiplets, NoCs, memory hierarchies and high-speed SerDes</span></li>
     <li><a href="https://github.com/BrendanJamesLynskey/Signal_Integrity">Signal Integrity &amp; High-Speed Digital Design</a><span>The main series: seventeen interactive decks in five sections, from transmission lines to channel operating margin, every number computed by a model</span></li>
+    <li><a href="https://brendanjameslynskey.github.io/SimEng_Hub_Toolkit/">Simulation Engineering Toolkit</a><span>Rust and PyO3, SystemC TLM-2.0, memory models, cocotb, CI, specifications and PPA around a simulator</span></li>
     <li><a href="https://brendanjameslynskey.github.io/Optical_Hub_Silicon_Photonics/">Silicon Photonics Fundamentals</a><span>Waveguides, couplers and WDM, with a mode solver running in the browser; the foundation of the optical series</span></li>
     <li><a href="https://brendanjameslynskey.github.io/Optical_Hub_Data_Centres/">Optical Technology for Data Centres</a><span>Pluggable transceivers and where their watts go, co-packaged optics and optical switching</span></li>
     <li><a href="https://brendanjameslynskey.github.io/Optical_Hub_AI_Processing/">Optical Technology for AI Processing</a><span>Can light do the arithmetic of AI? A map of optical computing and its costs</span></li>
@@ -194,13 +196,11 @@
     <li><a href="https://brendanjameslynskey.github.io/LLM_Hub_Fourier_Optics_Training/">Fourier Optics for Training</a><span>The companion series on LLM training: the backward pass in the frequency domain</span></li>
     <li><a href="https://brendanjameslynskey.github.io/LLM_Hub_Compute_in_Transit/">Compute in Transit</a><span>Computing on LLM traffic as it crosses a link, with an experiment and a results site</span></li>
     <li><a href="https://brendanjameslynskey.github.io/FHE_Hub_Accelerator_Simulators/">FHE Accelerator Simulators</a><span>Simulating an accelerator for CKKS bootstrapping, with a live in-browser simulator</span></li>
-    <li><a href="https://brendanjameslynskey.github.io/SimEng_Hub_Toolkit/">Simulation Engineering Toolkit</a><span>Rust and PyO3, SystemC TLM-2.0, memory models, cocotb, CI, specifications and PPA around a simulator</span></li>
     <li><a href="https://brendanjameslynskey.github.io/Cortex_M/">Arm Cortex-M</a><span>Eight decks on the microcontroller family, from Acorn to Armv8-M</span></li>
     <li><a href="https://brendanjameslynskey.github.io/Cortex_A/">Arm Cortex-A</a><span>Six decks on the application-profile family</span></li>
     <li><a href="https://brendanjameslynskey.github.io/Neoverse/">Arm Neoverse</a><span>Five decks on Arm's infrastructure CPUs and the CMN mesh</span></li>
     <li><a href="https://brendanjameslynskey.github.io/AMBA/">Arm AMBA</a><span>Six decks: AHB and APB, AXI, ACE and CHI coherency</span></li>
     <li><a href="https://brendanjameslynskey.github.io/Arm_System_IP/">Arm System IP</a><span>Four decks: GIC, SMMU, the DynamIQ Shared Unit, MPAM and CoreSight</span></li>
-    <li><a href="https://github.com/BrendanJamesLynskey/SoC">Modern SoC Design</a><span>Packaging, chiplets, NoCs, memory hierarchies and high-speed SerDes</span></li>
   </ul>
 </nav>
 <!-- series-index:end -->
@@ -208,6 +208,17 @@
 <h2 class="section-head">Interactive Presentations</h2>
 
 <div class="grid">
+  <div class="card active">
+    <div class="num sym">⬡</div>
+    <div class="info">
+      <h2>Modern SoC Design — 16-part series</h2>
+      <p>Packaging · NoC · Memory · SerDes · ML accelerators · Security · CXL · Power &amp; thermal · Clocks · FPGAs · Finance</p>
+    </div>
+    <div class="action">
+      <span class="badge badge-complete">16 decks</span>
+      <a href="https://brendanjameslynskey.github.io/SoC/" class="btn btn-launch">▶ Launch</a>
+    </div>
+  </div>
 
   <div class="card active">
     <div class="num">01</div>
@@ -218,78 +229,6 @@
     <div class="action">
       <span class="badge badge-new">NEW · 29 slides</span>
       <a href="https://brendanjameslynskey.github.io/RISC_V/" class="btn btn-launch">▶ Launch</a>
-    </div>
-  </div>
-
-  <div class="card active">
-    <div class="num sym">◈</div>
-    <div class="info">
-      <h2>Arm Cortex-M — 8-part Presentation Series</h2>
-      <p>History of Arm (Acorn → ARM1 → Armv9) · Cortex-M family (M0 – M85) · Armv6-M / v7-M / v8-M · Programmer's model · NVIC · MPU · DSP / FPU / Helium · CoreSight debug · Low-power · TrustZone — with interactive core &amp; ISA-version pickers</p>
-    </div>
-    <div class="action">
-      <span class="badge badge-new">NEW · 8 decks</span>
-      <a href="https://brendanjameslynskey.github.io/Cortex_M/" class="btn btn-launch">▶ Launch</a>
-    </div>
-  </div>
-
-  <div class="card active">
-    <div class="num sym">⇄</div>
-    <div class="info">
-      <h2>Arm AMBA — 6-part Presentation Series</h2>
-      <p>History of AMBA (1996 → 2024) · AHB &amp; APB · AXI deep dive (channels, bursts, IDs, QoS, Lite &amp; Stream) · ACE &amp; ACE-Lite coherency · CHI scalable coherency (CMN-600/650/700) · Future (CHI-C2C, UCIe chiplets, CXL, MPAM, RME / CCA, AI accelerators) — SystemVerilog snippets + minimal-hardware patterns throughout</p>
-    </div>
-    <div class="action">
-      <span class="badge badge-new">NEW · 6 decks</span>
-      <a href="https://brendanjameslynskey.github.io/AMBA/" class="btn btn-launch">▶ Launch</a>
-    </div>
-  </div>
-
-  <div class="card active">
-    <div class="num sym">◆</div>
-    <div class="info">
-      <h2>Arm Cortex-A — 6-part Presentation Series</h2>
-      <p>History &amp; family (ARM11 → A9 → A15 + big.LITTLE → A53/A57 AArch64 pivot → A76/A78 → Cortex-X1 → X925) · Armv8-A / v9-A architecture &amp; EL0-EL3 · Memory system (VMSA, caches, ordering, LSE atomics) · NEON / SVE / SVE2 / SME vectors · Security (TrustZone-A · PAC · BTI · MTE · RME / CCA) · OoO microarchitecture &amp; DynamIQ — with interactive core and EL pickers</p>
-    </div>
-    <div class="action">
-      <span class="badge badge-new">NEW · 6 decks</span>
-      <a href="https://brendanjameslynskey.github.io/Cortex_A/" class="btn btn-launch">▶ Launch</a>
-    </div>
-  </div>
-
-  <div class="card active">
-    <div class="num sym">▣</div>
-    <div class="info">
-      <h2>Arm Neoverse — 5-part Presentation Series</h2>
-      <p>History &amp; product lines (N1 / V1 / E1 / N2 / V2 / N3 / V3) · Server microarchitecture &amp; RAS · CMN-600/650/700/S3 mesh · SBSA + SystemReady + platform contract · Ecosystem — AWS Graviton 1-4, Ampere Altra / AmpereOne, NVIDIA Grace-Hopper, Microsoft Cobalt, Alibaba Yitian, SiPearl Rhea, Fujitsu A64FX — with interactive Neoverse-silicon picker</p>
-    </div>
-    <div class="action">
-      <span class="badge badge-new">NEW · 5 decks</span>
-      <a href="https://brendanjameslynskey.github.io/Neoverse/" class="btn btn-launch">▶ Launch</a>
-    </div>
-  </div>
-
-  <div class="card active">
-    <div class="num sym">⌬</div>
-    <div class="info">
-      <h2>Arm System IP — 4-part Presentation Series</h2>
-      <p>GIC (v2/v3/v4, GIC-400/500/600/700, SPI/PPI/SGI/LPI, ITS, vGIC) · SMMU (v2/v3, SMMU-600/700, stream tables, ATS/PASID/PRI, IORT) · DynamIQ Shared Unit (DSU-110/120/120AE, shared L3, CHI egress) · MPAM + CoreSight (Linux resctrl, DAP, ETM, ITM, STM, CTI, TRBE)</p>
-    </div>
-    <div class="action">
-      <span class="badge badge-new">NEW · 4 decks</span>
-      <a href="https://brendanjameslynskey.github.io/Arm_System_IP/" class="btn btn-launch">▶ Launch</a>
-    </div>
-  </div>
-
-  <div class="card">
-    <div class="num sym">⬡</div>
-    <div class="info">
-      <h2>Modern SoC Design — 16-part series</h2>
-      <p>Packaging · NoC · Memory · SerDes · ML accelerators · Security · CXL · Power &amp; thermal · Clocks · FPGAs · Finance</p>
-    </div>
-    <div class="action">
-      <span class="badge badge-complete">16 decks</span>
-      <a href="https://brendanjameslynskey.github.io/SoC/" class="btn btn-launch">▶ Launch</a>
     </div>
   </div>
 
@@ -314,18 +253,6 @@
     <div class="action">
       <span class="badge badge-complete">15 slides</span>
       <a href="https://brendanjameslynskey.github.io/SystemVerilog_Simulators/" class="btn btn-launch">▶ Launch</a>
-    </div>
-  </div>
-
-  <div class="card">
-    <div class="num sym">⊕</div>
-    <div class="info">
-      <h2>FHE Accelerator Simulators</h2>
-      <p>CKKS as a hardware workload · Anatomy of bootstrapping · A SimPy accelerator model with a live in-browser simulator · Optical NTT engines: precision, conversion &amp; power · Design-space results: SRAM, key traffic, NTT-bound vs memory-bound</p>
-    </div>
-    <div class="action">
-      <span class="badge badge-complete">5 decks + code</span>
-      <a href="https://brendanjameslynskey.github.io/FHE_Hub_Accelerator_Simulators/" class="btn btn-launch">▶ Launch</a>
     </div>
   </div>
 
@@ -425,82 +352,129 @@
     </div>
   </div>
 
-</div>
-
-<h2 class="section-head">Optical Technology</h2>
-<p class="section-intro">Light as interconnect and as compute. Silicon Photonics Fundamentals is the foundation: the device physics the other series link to instead of re-explaining.</p>
-
-<div class="grid">
-
   <div class="card">
-    <div class="num sym">≋</div>
+    <div class="num sym">⊕</div>
     <div class="info">
-      <h2>Silicon Photonics Fundamentals</h2>
-      <p>Waveguides, couplers and WDM, with a mode solver in the browser · Mach–Zehnder and ring modulators, germanium photodiodes, with a modulator explorer · Lasers, packaging and the energy-per-bit budget, with a link-budget explorer. The device glossary the data-centre and AI-processing series build on</p>
+      <h2>FHE Accelerator Simulators</h2>
+      <p>CKKS as a hardware workload · Anatomy of bootstrapping · A SimPy accelerator model with a live in-browser simulator · Optical NTT engines: precision, conversion &amp; power · Design-space results: SRAM, key traffic, NTT-bound vs memory-bound</p>
     </div>
     <div class="action">
-      <span class="badge badge-new">NEW · 3 decks</span>
-      <a href="https://brendanjameslynskey.github.io/Optical_Hub_Silicon_Photonics/" class="btn btn-launch">▶ Launch</a>
-    </div>
-  </div>
-
-  <div class="card">
-    <div class="num sym">⇄</div>
-    <div class="info">
-      <h2>Optical Technology for Data Centres</h2>
-      <p>Pluggable transceivers to linear-drive optics, with a module-power explorer · Co-packaged optics and optical I/O · Optical circuit switching: Google's optical spine and TPU v4 · Optical networks for AI clusters, with a transceiver-count calculator. Device physics linked from Silicon Photonics Fundamentals</p>
-    </div>
-    <div class="action">
-      <span class="badge badge-new">NEW · 4 decks</span>
-      <a href="https://brendanjameslynskey.github.io/Optical_Hub_Data_Centres/" class="btn btn-launch">▶ Launch</a>
+      <span class="badge badge-complete">5 decks + code</span>
+      <a href="https://brendanjameslynskey.github.io/FHE_Hub_Accelerator_Simulators/" class="btn btn-launch">▶ Launch</a>
     </div>
   </div>
 
   <div class="card">
     <div class="num sym">◈</div>
     <div class="info">
-      <h2>Optical Technology for AI Processing</h2>
-      <p>A map of optical computing, with an MZI-mesh error explorer · Optical matrix multiply: precision, conversions and an energy-per-MAC model · Where optics could win, and the limits, with a win map · The public landscape, every company claim attributed and labelled, with a claim checker</p>
+      <h2>Arm Cortex-M — 8-part Presentation Series</h2>
+      <p>History of Arm (Acorn → ARM1 → Armv9) · Cortex-M family (M0 – M85) · Armv6-M / v7-M / v8-M · Programmer's model · NVIC · MPU · DSP / FPU / Helium · CoreSight debug · Low-power · TrustZone — with interactive core &amp; ISA-version pickers</p>
+    </div>
+    <div class="action">
+      <span class="badge badge-new">NEW · 8 decks</span>
+      <a href="https://brendanjameslynskey.github.io/Cortex_M/" class="btn btn-launch">▶ Launch</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="num sym">⇄</div>
+    <div class="info">
+      <h2>Arm AMBA — 6-part Presentation Series</h2>
+      <p>History of AMBA (1996 → 2024) · AHB &amp; APB · AXI deep dive (channels, bursts, IDs, QoS, Lite &amp; Stream) · ACE &amp; ACE-Lite coherency · CHI scalable coherency (CMN-600/650/700) · Future (CHI-C2C, UCIe chiplets, CXL, MPAM, RME / CCA, AI accelerators) — SystemVerilog snippets + minimal-hardware patterns throughout</p>
+    </div>
+    <div class="action">
+      <span class="badge badge-new">NEW · 6 decks</span>
+      <a href="https://brendanjameslynskey.github.io/AMBA/" class="btn btn-launch">▶ Launch</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="num sym">◆</div>
+    <div class="info">
+      <h2>Arm Cortex-A — 6-part Presentation Series</h2>
+      <p>History &amp; family (ARM11 → A9 → A15 + big.LITTLE → A53/A57 AArch64 pivot → A76/A78 → Cortex-X1 → X925) · Armv8-A / v9-A architecture &amp; EL0-EL3 · Memory system (VMSA, caches, ordering, LSE atomics) · NEON / SVE / SVE2 / SME vectors · Security (TrustZone-A · PAC · BTI · MTE · RME / CCA) · OoO microarchitecture &amp; DynamIQ — with interactive core and EL pickers</p>
+    </div>
+    <div class="action">
+      <span class="badge badge-new">NEW · 6 decks</span>
+      <a href="https://brendanjameslynskey.github.io/Cortex_A/" class="btn btn-launch">▶ Launch</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="num sym">▣</div>
+    <div class="info">
+      <h2>Arm Neoverse — 5-part Presentation Series</h2>
+      <p>History &amp; product lines (N1 / V1 / E1 / N2 / V2 / N3 / V3) · Server microarchitecture &amp; RAS · CMN-600/650/700/S3 mesh · SBSA + SystemReady + platform contract · Ecosystem — AWS Graviton 1-4, Ampere Altra / AmpereOne, NVIDIA Grace-Hopper, Microsoft Cobalt, Alibaba Yitian, SiPearl Rhea, Fujitsu A64FX — with interactive Neoverse-silicon picker</p>
+    </div>
+    <div class="action">
+      <span class="badge badge-new">NEW · 5 decks</span>
+      <a href="https://brendanjameslynskey.github.io/Neoverse/" class="btn btn-launch">▶ Launch</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="num sym">⌬</div>
+    <div class="info">
+      <h2>Arm System IP — 4-part Presentation Series</h2>
+      <p>GIC (v2/v3/v4, GIC-400/500/600/700, SPI/PPI/SGI/LPI, ITS, vGIC) · SMMU (v2/v3, SMMU-600/700, stream tables, ATS/PASID/PRI, IORT) · DynamIQ Shared Unit (DSU-110/120/120AE, shared L3, CHI egress) · MPAM + CoreSight (Linux resctrl, DAP, ETM, ITM, STM, CTI, TRBE)</p>
     </div>
     <div class="action">
       <span class="badge badge-new">NEW · 4 decks</span>
-      <a href="https://brendanjameslynskey.github.io/Optical_Hub_AI_Processing/" class="btn btn-launch">▶ Launch</a>
+      <a href="https://brendanjameslynskey.github.io/Arm_System_IP/" class="btn btn-launch">▶ Launch</a>
+    </div>
+  </div>
+
+</div>
+
+<h2 class="section-head">Arithmetic &amp; ML Hardware</h2>
+
+<div class="grid">
+
+  <div class="card">
+    <div class="num sym">÷</div>
+    <div class="info">
+      <h2>Integer &amp; Floating-Point Dividers</h2>
+      <p>Restoring · Non-restoring · SRT radix-2/4 · Newton-Raphson · Goldschmidt · IEEE 754 FP32 architectures</p>
+    </div>
+    <div class="action">
+      <span class="badge badge-rtl">RTL</span>
+      <a href="https://github.com/BrendanJamesLynskey?tab=repositories&q=Divider" class="btn btn-repo">repos →</a>
     </div>
   </div>
 
   <div class="card">
-    <div class="num sym">◎</div>
+    <div class="num sym">∠</div>
     <div class="info">
-      <h2>Fourier Optics for Inference</h2>
-      <p>Fourier optics for engineers: the 4f system, ENOB, conversion energy · Where transforms appear in LLM inference: an Amdahl analysis · Optical prefill pools, simulated: heterogeneous pools, break-even points and compute in transit for the KV hand-off, with a live in-browser simulator · Inside a photonic link: modulators and bias points, coherent detection and the receiver · AI workloads on a stacked photonic chip: a workload screen at matched precision</p>
+      <h2>CORDIC</h2>
+      <p>Synthesisable SystemVerilog implementations of the CORDIC algorithm — rotation and vectoring modes, configurable iteration count and fixed-point format</p>
     </div>
     <div class="action">
-      <span class="badge badge-complete">5 decks + code</span>
-      <a href="https://brendanjameslynskey.github.io/LLM_Hub_Fourier_Optics_Inference/" class="btn btn-launch">▶ Launch</a>
+      <span class="badge badge-rtl">RTL</span>
+      <a href="https://github.com/BrendanJamesLynskey/CORDIC" class="btn btn-repo">repo →</a>
     </div>
   </div>
 
   <div class="card">
-    <div class="num sym">◎</div>
+    <div class="num sym">№</div>
     <div class="info">
-      <h2>Fourier Optics for Training</h2>
-      <p>Transforms in training workloads: the backward pass, weight-masked and data-by-data products, and a training-step Amdahl explorer · Optical backpropagation and in-situ training, with a live three-trainer demo · Optical engines in a training cluster: mask rewrites per step, layer-major scheduling and DeMo</p>
+      <h2>Neural Network Data Types</h2>
+      <p>SystemVerilog implementations of 9 numerical formats (FP32 down to FP4) used in neural-network training and inference hardware — includes BF16, FP16, FP8 (E4M3/E5M2), INT8/INT4 and FP4 variants</p>
     </div>
     <div class="action">
-      <span class="badge badge-complete">3 decks + code</span>
-      <a href="https://brendanjameslynskey.github.io/LLM_Hub_Fourier_Optics_Training/" class="btn btn-launch">▶ Launch</a>
+      <span class="badge badge-rtl">RTL</span>
+      <a href="https://github.com/BrendanJamesLynskey/NN_data_types" class="btn btn-repo">repo →</a>
     </div>
   </div>
 
   <div class="card">
-    <div class="num sym">↯</div>
+    <div class="num sym">∑</div>
     <div class="info">
-      <h2>Compute in Transit</h2>
-      <p>The follow-on to Fourier Optics for Inference: computing on LLM training and inference traffic as it crosses a link, including a photonic link module (arXiv:2608.21536), its operations-per-byte budget, frequency-domain gradient compression and the KV hand-off</p>
+      <h2>Transformer Decoder — RTL Accelerator</h2>
+      <p>Synthesisable SystemVerilog implementation of a pre-norm transformer decoder block with KV-cache, plus full verification suite (84 tests passing)</p>
     </div>
     <div class="action">
-      <span class="badge badge-complete">5 decks + code</span>
-      <a href="https://brendanjameslynskey.github.io/LLM_Hub_Compute_in_Transit/" class="btn btn-launch">▶ Launch</a>
+      <span class="badge badge-rtl">RTL</span>
+      <a href="https://github.com/BrendanJamesLynskey/LLM_Transformer_Decoder_RTL" class="btn btn-repo">repo →</a>
     </div>
   </div>
 
@@ -608,55 +582,80 @@
 
 </div>
 
-<h2 class="section-head">Arithmetic &amp; ML Hardware</h2>
+<h2 class="section-head">Optical Technology</h2>
+<p class="section-intro">Light as interconnect and as compute. Silicon Photonics Fundamentals is the foundation: the device physics the other series link to instead of re-explaining.</p>
 
 <div class="grid">
 
   <div class="card">
-    <div class="num sym">÷</div>
+    <div class="num sym">≋</div>
     <div class="info">
-      <h2>Integer &amp; Floating-Point Dividers</h2>
-      <p>Restoring · Non-restoring · SRT radix-2/4 · Newton-Raphson · Goldschmidt · IEEE 754 FP32 architectures</p>
+      <h2>Silicon Photonics Fundamentals</h2>
+      <p>Waveguides, couplers and WDM, with a mode solver in the browser · Mach–Zehnder and ring modulators, germanium photodiodes, with a modulator explorer · Lasers, packaging and the energy-per-bit budget, with a link-budget explorer. The device glossary the data-centre and AI-processing series build on</p>
     </div>
     <div class="action">
-      <span class="badge badge-rtl">RTL</span>
-      <a href="https://github.com/BrendanJamesLynskey?tab=repositories&q=Divider" class="btn btn-repo">repos →</a>
+      <span class="badge badge-new">NEW · 3 decks</span>
+      <a href="https://brendanjameslynskey.github.io/Optical_Hub_Silicon_Photonics/" class="btn btn-launch">▶ Launch</a>
     </div>
   </div>
 
   <div class="card">
-    <div class="num sym">∠</div>
+    <div class="num sym">⇄</div>
     <div class="info">
-      <h2>CORDIC</h2>
-      <p>Synthesisable SystemVerilog implementations of the CORDIC algorithm — rotation and vectoring modes, configurable iteration count and fixed-point format</p>
+      <h2>Optical Technology for Data Centres</h2>
+      <p>Pluggable transceivers to linear-drive optics, with a module-power explorer · Co-packaged optics and optical I/O · Optical circuit switching: Google's optical spine and TPU v4 · Optical networks for AI clusters, with a transceiver-count calculator. Device physics linked from Silicon Photonics Fundamentals</p>
     </div>
     <div class="action">
-      <span class="badge badge-rtl">RTL</span>
-      <a href="https://github.com/BrendanJamesLynskey/CORDIC" class="btn btn-repo">repo →</a>
+      <span class="badge badge-new">NEW · 4 decks</span>
+      <a href="https://brendanjameslynskey.github.io/Optical_Hub_Data_Centres/" class="btn btn-launch">▶ Launch</a>
     </div>
   </div>
 
   <div class="card">
-    <div class="num sym">№</div>
+    <div class="num sym">◈</div>
     <div class="info">
-      <h2>Neural Network Data Types</h2>
-      <p>SystemVerilog implementations of 9 numerical formats (FP32 down to FP4) used in neural-network training and inference hardware — includes BF16, FP16, FP8 (E4M3/E5M2), INT8/INT4 and FP4 variants</p>
+      <h2>Optical Technology for AI Processing</h2>
+      <p>A map of optical computing, with an MZI-mesh error explorer · Optical matrix multiply: precision, conversions and an energy-per-MAC model · Where optics could win, and the limits, with a win map · The public landscape, every company claim attributed and labelled, with a claim checker</p>
     </div>
     <div class="action">
-      <span class="badge badge-rtl">RTL</span>
-      <a href="https://github.com/BrendanJamesLynskey/NN_data_types" class="btn btn-repo">repo →</a>
+      <span class="badge badge-new">NEW · 4 decks</span>
+      <a href="https://brendanjameslynskey.github.io/Optical_Hub_AI_Processing/" class="btn btn-launch">▶ Launch</a>
     </div>
   </div>
 
   <div class="card">
-    <div class="num sym">∑</div>
+    <div class="num sym">◎</div>
     <div class="info">
-      <h2>Transformer Decoder — RTL Accelerator</h2>
-      <p>Synthesisable SystemVerilog implementation of a pre-norm transformer decoder block with KV-cache, plus full verification suite (84 tests passing)</p>
+      <h2>Fourier Optics for Inference</h2>
+      <p>Fourier optics for engineers: the 4f system, ENOB, conversion energy · Where transforms appear in LLM inference: an Amdahl analysis · Optical prefill pools, simulated: heterogeneous pools, break-even points and compute in transit for the KV hand-off, with a live in-browser simulator · Inside a photonic link: modulators and bias points, coherent detection and the receiver · AI workloads on a stacked photonic chip: a workload screen at matched precision</p>
     </div>
     <div class="action">
-      <span class="badge badge-rtl">RTL</span>
-      <a href="https://github.com/BrendanJamesLynskey/LLM_Transformer_Decoder_RTL" class="btn btn-repo">repo →</a>
+      <span class="badge badge-complete">5 decks + code</span>
+      <a href="https://brendanjameslynskey.github.io/LLM_Hub_Fourier_Optics_Inference/" class="btn btn-launch">▶ Launch</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="num sym">◎</div>
+    <div class="info">
+      <h2>Fourier Optics for Training</h2>
+      <p>Transforms in training workloads: the backward pass, weight-masked and data-by-data products, and a training-step Amdahl explorer · Optical backpropagation and in-situ training, with a live three-trainer demo · Optical engines in a training cluster: mask rewrites per step, layer-major scheduling and DeMo</p>
+    </div>
+    <div class="action">
+      <span class="badge badge-complete">3 decks + code</span>
+      <a href="https://brendanjameslynskey.github.io/LLM_Hub_Fourier_Optics_Training/" class="btn btn-launch">▶ Launch</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="num sym">↯</div>
+    <div class="info">
+      <h2>Compute in Transit</h2>
+      <p>The follow-on to Fourier Optics for Inference: computing on LLM training and inference traffic as it crosses a link, including a photonic link module (arXiv:2608.21536), its operations-per-byte budget, frequency-domain gradient compression and the KV hand-off</p>
+    </div>
+    <div class="action">
+      <span class="badge badge-complete">5 decks + code</span>
+      <a href="https://brendanjameslynskey.github.io/LLM_Hub_Compute_in_Transit/" class="btn btn-launch">▶ Launch</a>
     </div>
   </div>
 
